@@ -6,6 +6,13 @@
   justify-content: space-between;
 }
 
+.header__brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--clr-fg-alt);
+}
+
 @media (max-width: 600px) {
   .header {
     height: 6em;

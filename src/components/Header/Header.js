@@ -7,7 +7,7 @@ const Header = () => {
 
   return (
     <header className='header center'>
-      <h3>
+      <div className='header__brand'>
         {homepage ? (
           <a href={homepage} className='link'>
             {title}
@@ -15,7 +15,7 @@ const Header = () => {
         ) : (
           title
         )}
-      </h3>
+      </div>
       <Navbar />
     </header>
   )
